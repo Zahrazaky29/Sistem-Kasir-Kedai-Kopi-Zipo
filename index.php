@@ -3,9 +3,7 @@ require_once 'Model.php';
 require_once 'Service.php';
 require_once 'Database.php';
 
-// GANTI DENGAN URL FIREBASE REALTIME DATABASE KELOMPOKMU
-$firebaseUrl = "https://firebasedatabase.app";
-$storage = new FirebaseStorage($firebaseUrl);
+$storage = new Database();
 
 $struk = null;
 
